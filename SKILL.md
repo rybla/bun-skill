@@ -16,4 +16,3 @@ This project uses Bun for:
 - Add a new development-only dependency: `bun add --dev <package>`
 - Evaluate a string as a script: `bun -e <script>`
   - Example: `bun -e "console.log('hello world')"` prints `hello world` to the console
-
